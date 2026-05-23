@@ -1,73 +1,101 @@
-# React + TypeScript + Vite
+# 🛡️ EvilURL Shield
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A cybersecurity web application that detects phishing domains, Unicode homograph attacks, and suspicious URLs using real-time analysis and risk scoring.
 
-Currently, two official plugins are available:
+🌐 Live Demo: https://evilurl-shield.pages.dev
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+---
 
-## React Compiler
+## 🚀 Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- Unicode Homograph Attack Detection
+- Mixed-script (Latin + Cyrillic) detection
+- Punycode / IDN spoof detection
+- Brand impersonation detection (Google, Instagram, PayPal, etc.)
+- WHOIS domain age analysis
+- Risk scoring engine (0–100)
+- Threat level classification (LOW / MEDIUM / HIGH)
+- Cybersecurity-style explanation output
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+## 🧠 How It Works
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+1. User enters a domain (e.g. `inѕtagram.com`)
+2. System analyzes:
+   - Unicode characters
+   - Script mixing
+   - Punycode format
+   - Domain age (WHOIS)
+3. Risk engine calculates a score
+4. Threat level is displayed
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+---
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+## ⚙️ Tech Stack
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+- React (Vite)
+- TypeScript
+- Tailwind CSS
+- Cloudflare Pages (deployment)
+- HackerTarget WHOIS API
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+---
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+## 📂 Project Structure
+
+
+src/
+├── utils/
+│ ├── scanDomain.ts
+│ ├── intel.ts
+│ ├── punycode.ts
+│ ├── history.ts
+│ └── explainThreat.ts
+├── App.tsx
+└── main.tsx
+
+
+---
+
+## 🛠️ Setup (Local)
+
+```bash
+git clone https://github.com/jaden-mas1010/evilurl-shield.git
+cd evilurl-shield
+npm install
+npm run dev
+📦 Build
+npm run build
+☁️ Deployment
+
+Deployed using Cloudflare Pages
+
+Build command: npm run build
+Output directory: dist
+⚠️ Disclaimer
+
+This tool is for educational and cybersecurity research purposes only.
+
+👨‍💻 Author
+
+Jaden
+
+GitHub: https://github.com/jaden-mas1010
+
+⭐ Future Improvements
+VirusTotal integration
+AI-based phishing detection model
+SOC dashboard analytics
+Backend threat database
+
+---
+
+If you want next upgrade, I can help you add:
+
+👉 :contentReference[oaicite:0]{index=0}  
+👉 :contentReference[oaicite:1]{index=1}  
+👉 :contentReference[oaicite:2]{index=2}  
+👉 :contentReference[oaicite:3]{index=3}  
+
+Just say 👍
